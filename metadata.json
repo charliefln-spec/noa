@@ -1,0 +1,6 @@
+{
+  "name": "Dulce Caos · Corsets por encomenda",
+  "description": "Linha Luna Corset: Luna, Noir, Rouge, Blush e Ivory. Corsets pra usar por cima, feitos por encomenda no seu tamanho. Pré-venda de lançamento pelo WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

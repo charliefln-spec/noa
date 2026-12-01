@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Dulce · Corsets pra usar por cima, feitos por encomenda</title>
+    <meta
+      name="description"
+      content="Linha Luna Corset: Luna, Noir, Rouge, Blush e Ivory. Corsets pra usar por cima, feitos por encomenda no seu tamanho. Pré-venda de lançamento pelo WhatsApp."
+    />
+    <meta name="theme-color" content="#0E0907" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:title" content="Dulce · Corsets pra usar por cima, feitos por encomenda" />
+    <meta
+      property="og:description"
+      content="Linha Luna Corset: Luna, Noir, Rouge, Blush e Ivory. Corsets pra usar por cima, feitos por encomenda no seu tamanho. Pré-venda de lançamento pelo WhatsApp."
+    />
+    <meta property="og:image" content="/img/og.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="/img/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&family=Jost:wght@400;500&family=Pinyon+Script&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preload" as="image" href="/img/trench.jpg" />
+    <script>
+      (function () {
+        var H = document.documentElement.classList;
+        var e = /[?&]estatico=1/.test(location.search);
+        var r = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+        if (!e && !r) {
+          H.add('mo');
+          try {
+            if (innerWidth > 900 && !sessionStorage.getItem('dc-intro')) {
+              H.add('intro');
+              sessionStorage.setItem('dc-intro', '1');
+            }
+          } catch (x) {}
+        }
+        if (e) H.add('estatico');
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
