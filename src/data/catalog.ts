@@ -1,4 +1,4 @@
-export const WHATSAPP_NUMBER = '5548996229262';
+export const WHATSAPP_NUMBER = '554892217138';
 
 export function buildWhatsAppUrl(message: string): string {
   return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
@@ -113,12 +113,12 @@ export const ESSENCE_CARDS = [
   },
   {
     id: 'tortura',
-    prefix: 'Dulce',
-    emphasis: 'Tortura.',
-    description: 'A força também é feminina.',
+    prefix: '',
+    emphasis: '',
+    description: '',
     image: '/img/ela-tortura.jpg',
-    alt: 'Dulce com o corset da linha Dulce Tortura',
-    whatsappMsg: 'Oi! Quero conhecer a linha Dulce Tortura.',
+    alt: 'Corset preto estruturado da coleção Dulce',
+    whatsappMsg: 'Oi! Quero conhecer esse corset da Dulce.',
   },
   {
     id: 'dulce',

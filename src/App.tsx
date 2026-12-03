@@ -11,6 +11,7 @@ import {
 } from './data/catalog';
 import {BarbatanasSvg, SvgSpriteSymbols} from './components/SvgSymbols';
 import {CollectionStage} from './components/CollectionStage';
+import {LookbookGallery} from './components/LookbookGallery';
 import {MeasurementGuide} from './components/MeasurementGuide';
 
 gsap.registerPlugin(ScrollTrigger);
@@ -513,6 +514,15 @@ export default function App() {
               Coleção
             </a>
             <a
+              href="#galeria"
+              onClick={(e) => {
+                e.preventDefault();
+                scrollToTarget('#galeria');
+              }}
+            >
+              Galeria
+            </a>
+            <a
               href="#como-encomendar"
               onClick={(e) => {
                 e.preventDefault();
@@ -601,6 +611,7 @@ export default function App() {
         >
           {[
             {href: '#colecao', label: 'Coleção'},
+            {href: '#galeria', label: 'Galeria'},
             {href: '#como-encomendar', label: 'Como encomendar'},
             {href: '#medidas', label: 'Medidas'},
             {href: '#duvidas', label: 'Dúvidas'},
@@ -806,43 +817,33 @@ export default function App() {
               <p className="ap rv">
                 Poá, alça fina e laço preto. Pro dia em que você quer leveza sem perder a atitude.
               </p>
-              <div className="mini-card rv">
-                <dl className="ficha">
-                  <div>
-                    <dt>Preço de lançamento</dt>
-                    <dd className="pend" data-pendente="preco">
-                      A confirmar com ela
-                    </dd>
-                  </div>
-                  <div>
-                    <dt>Prazo</dt>
-                    <dd>Informado no atendimento</dd>
-                  </div>
-                </dl>
-                <a
-                  className="btn btn-3"
-                  href={buildWhatsAppUrl(poaWaMsg)}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  data-pendente="whatsapp"
-                >
-                  <svg>
-                    <use href="#wa" />
-                  </svg>
-                  Encomendar o poá
-                </a>
-              </div>
             </div>
-            <figure className="cort">
-              <img
-                src="/img/ela-poa.jpg"
-                width={1200}
-                height={1500}
-                loading="lazy"
-                referrerPolicy="no-referrer"
-                alt="Dulce com o corset branco de poá preto, alça fina e laço preto"
-              />
-            </figure>
+            <div className="mini-card rv">
+              <dl className="ficha">
+                <div>
+                  <dt>Preço de lançamento</dt>
+                  <dd className="pend" data-pendente="preco">
+                    A confirmar com ela
+                  </dd>
+                </div>
+                <div>
+                  <dt>Prazo</dt>
+                  <dd>Informado no atendimento</dd>
+                </div>
+              </dl>
+              <a
+                className="btn btn-3"
+                href={buildWhatsAppUrl(poaWaMsg)}
+                target="_blank"
+                rel="noopener noreferrer"
+                data-pendente="whatsapp"
+              >
+                <svg>
+                  <use href="#wa" />
+                </svg>
+                Encomendar o poá
+              </a>
+            </div>
           </div>
         </section>
 
@@ -878,10 +879,12 @@ export default function App() {
                   />
                   <figcaption>
                     <div>
-                      <b>
-                        {item.prefix} <em>{item.emphasis}</em>
-                      </b>
-                      <span>{item.description}</span>
+                      {(item.prefix || item.emphasis) && (
+                        <b>
+                          {item.prefix} {item.emphasis && <em>{item.emphasis}</em>}
+                        </b>
+                      )}
+                      {item.description && <span>{item.description}</span>}
                     </div>
                     <a
                       href={buildWhatsAppUrl(item.whatsappMsg)}
@@ -1004,6 +1007,9 @@ export default function App() {
             <p className="camp-nota">Imagens de campanha.</p>
           </div>
         </section>
+
+        {/* ===== CENA 5C · GALERIA ===== */}
+        <LookbookGallery />
 
         {/* ===== CENA 6 · ACABAMENTO ===== */}
         <section className="acab cena" id="cena-6">
@@ -1224,7 +1230,7 @@ export default function App() {
                 rel="noopener noreferrer"
                 data-pendente="whatsapp"
               >
-                WhatsApp · (48) 99622-9262
+                WhatsApp · (48) 9221-7138
               </a>
               <span className="pend" data-pendente="instagram">
                 Instagram (@ a confirmar)
